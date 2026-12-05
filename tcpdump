@@ -1,0 +1,30 @@
+tcpdump is a CLI packet capture tool
+
+*Basic Packet Capture*
+
+tcpdump -i any captures files from all available interfaces 
+tcpdump -i INTERFACE captures files in the specified interface
+tcpdump -w FILE saves captured packets in a file
+tcpdump -r FILE read captures packets from a file
+tcpdump -c COUNT specifies the number number of packets to capture 
+tcpdump -n option is used to tell tcpdump to not resolve DNS when capturing packets
+tcpdump -nn option is used to tell tcpdump to not resolve DNS and ports
+tcpdump -v used to get more verbose output 
+tcpdump -vv option is used to get even more verbose output than the -v option. More specifically, time to live, identification, total length and options of IP packet. 
+tcpdump -vvv option is used to even more verbose output than -vv option.
+
+*Filtering Expressions*
+
+Filering by Host
+tcpdump host <hostIP or hostname> -w <FILE_NAME>.pcap
+  - The command above captures packets from the specified host and saves it to <FILE_NAME>.pcap
+
+Filtering by source host 
+
+- tcpdump src host <IP_ADDRESS>
+- tcpdump src host <HOSTNAME>
+
+Filtering by destination address
+
+- tcpdump dst host <IP_ADDRESS>
+- tcpdump dst host <HOSTNAME>
