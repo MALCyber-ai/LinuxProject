@@ -1,0 +1,5 @@
+-sL
+Does a list scan. List targets it will scan. It does not scan. 
+
+-sn 
+  - Does a port scan 
