@@ -1,0 +1,5 @@
+TCP, by design, has 65,535 ports
+
+Web servers typically listen on port 80 and 443
+
+DNS server typically listen on port 53
