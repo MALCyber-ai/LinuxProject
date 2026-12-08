@@ -3,3 +3,72 @@ Does a list scan. List targets it will scan. It does not scan.
 
 -sn 
   - Does a port scan 
+
+-sT
+  - Connect scan. nmap tries to connect using the TCP 3 way handshake. If the connection completes, nmap breaks down the connection.
+
+-sS 
+  - SYN scan. Only executes the first step in a three-way handshake.
+
+-sU 
+  - Scans for UDP services
+
+*Limit the Target Ports*
+
+-F 
+  - Fast mode, scans the 100 most common ports 
+-p[range]
+  - EX: -p10-1024, -p- (scans all ports 1-65535), -p-25 (scans from 1-25)
+
+OS Detection
+
+-O
+  Enables OS detection. Nmap uses various indicators to make educated guesses
+
+Service and Version Detection
+
+-sV
+  Enables version detection
+
+-A
+  Enables OS detection, version scanning, and traceroute, among other things
+
+-Pn 
+  Forces a port scan on every host
+
+TIMING
+
+-T0 (paranoid)
+-T1 (sneaky)
+-T2 (polite)
+-T3 (normal)
+-T4 (agressive) 
+
+CONTROLLING PARALLEL PROBES
+
+Parallel service proces
+--min-parallelism <numprobes>
+--max-parallelism <numprobes>
+
+CONTROLLING RATES
+--min-rate <number>
+--max-rate <number>
+
+TIMEOUT
+--host-timeout
+
+REAL-TIME OUTPUT
+-v 
+  verbosity level. EX: -vv and -v4
+-d 
+  debugging level
+
+REPORT 
+-oN 
+  Normal Output
+-oX
+  XML Output
+-oG
+  grep-able Output
+-oA
+  Output in all major formats 
