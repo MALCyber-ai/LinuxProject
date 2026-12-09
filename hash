@@ -1,0 +1,32 @@
+A hash value is fixed sized string or characters that is computed by a hash function
+
+Hash functions have no key and its computationally impractical to go from output back to input. It creates a summary or digest of the data, and it has a fixed size. 
+
+
+Three Insecure Practices When Storing Passwords:
+1. Storing passwords in plaintext
+2. Storing passwords using a deprecated encryption
+3. Storing passwords using an insecure hashing algorithm
+
+Salting
+A salt adds a random value before hashing, so two of the passwords look completely different when hashed
+
+A rainbow table is a lookup of hashes to plaintext
+
+Tools that add hashes automatically:
+- Bcrypt
+- Scrypt
+- Argon2
+- PBKDF2
+
+Online tools to crach hashes
+- CrackStation
+- Hashes.com
+
+Site to find hashformats and password prefixes
+- https://hashcat.net/wiki/doku.php?id=example_hashes
+
+How to crach a hash
+1. Identify the hash
+2. Save the hash to file and run hashcat 
+3. Read the result or view the file in hashcat -m 1400 hash2.txt --show
